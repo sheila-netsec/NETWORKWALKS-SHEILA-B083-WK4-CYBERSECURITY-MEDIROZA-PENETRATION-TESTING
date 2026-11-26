@@ -78,6 +78,4 @@ This is a **public, sanitized portfolio copy**. It intentionally excludes patien
 
 The original project brief was marked confidential and is therefore not included. Do not upload raw captures, unredacted reports, or training datasets to a public repository.
 
-## Disclaimer
 
-This repository documents an authorized educational exercise. It is provided for learning and portfolio purposes only. Do not test systems without explicit written permission from their owners.
